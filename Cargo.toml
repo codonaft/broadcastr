@@ -1,13 +1,13 @@
 [package]
 categories = ["network-programming"]
 description = "Broadcast Nostr events to other relays"
-documentation = "https://github.com/codonaft/broadcastr#readme"
+documentation = "https://gittr.space/npub1alptdev5srcw2hxg03567p4k6xs3lgj7f6545suc0rzp0xw98svse7rg94/broadcastr#readme"
 edition = "2024"
 keywords = ["nostr", "relay", "social", "proxy", "server"]
 license = "MIT OR Apache-2.0"
 name = "broadcastr"
 readme = "README.md"
-repository = "https://github.com/codonaft/broadcastr"
+repository = "https://relay.ngit.dev/npub1alptdev5srcw2hxg03567p4k6xs3lgj7f6545suc0rzp0xw98svse7rg94/broadcastr.git"
 version = "0.0.3"
 
 [dependencies]

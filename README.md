@@ -37,7 +37,7 @@ cargo install --locked broadcastr
 
 ### From git
 ```bash
-cargo install --locked --force --git https://github.com/codonaft/broadcastr
+cargo install --locked --force --git https://relay.ngit.dev/npub1alptdev5srcw2hxg03567p4k6xs3lgj7f6545suc0rzp0xw98svse7rg94/broadcastr.git
 ```
 
 ## Run
@@ -152,7 +152,7 @@ http {
 </p>
 </details>
 
-▶ ⚙️ [**OpenRC**](https://github.com/codonaft/broadcastr/blob/main/openrc/broadcastr.initd)
+▶ ⚙️ [**OpenRC**](https://gitworkshop.dev/npub1alptdev5srcw2hxg03567p4k6xs3lgj7f6545suc0rzp0xw98svse7rg94/broadcastr/tree/main/openrc/broadcastr.initd)
 
 ## TODO
 - [x] make it compatible with ordinary clients (besides `nak`)
@@ -227,6 +227,7 @@ http {
   - [ ] make it addable as a [bot](https://github.com/nostr-protocol/nips/blob/master/24.md#kind-0) to a [concord](https://github.com/concord-protocol/concord) [community](https://armada.buzz) to improve private group messages transmission?
 - [ ] option to make all discovered relays read only?
 - [ ] read blocked relays from event kind `10006`
+- [ ] never remove loopback addresses, specified as args or parts of local files
 
 ## Support
 I'm currently investing [all my time](https://codonaft.com/why) in FOSS projects.
