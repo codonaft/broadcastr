@@ -268,7 +268,7 @@ async fn main() -> ah::Result<()> {
 
     log::info!("starting {VERSION} {args:#?}");
 
-    let _ = crypto::CryptoProvider::install_default(crypto::ring::default_provider());
+    let _ = crypto::CryptoProvider::install_default(crypto::aws_lc_rs::default_provider());
 
     RELAY_INFO
         .set(nostr_utils::relay_info(&args)?)

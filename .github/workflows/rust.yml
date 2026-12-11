@@ -8,7 +8,7 @@ env:
   CARGO_NET_RETRY: 10
   RUSTUP_MAX_RETRIES: 10
   RUSTFLAGS: "--deny warnings --warn bare-trait-objects"
-  STABLE_VERSION: "1.95.0"
+  STABLE_VERSION: "1.100.1"
   NIGHTLY_VERSION: "nightly-2026-04-16"
   ZIG_VERSION: "0.14.1"
 

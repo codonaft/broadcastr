@@ -20,23 +20,23 @@ futures-util = { version = "0.3", default-features = false }
 git-version = "0.3"
 governor = "0.10"
 http-body-util = "0.1"
-http_wire = "0.7"
+http_wire = "0.10"
 humantime = "2"
 indexmap = "2"
-itertools = "0.14"
-json-patch = "4"
+itertools = "0.15"
+json-patch = "5"
 log = "0.4"
-lru = "0.18"
+lru = "0.19"
 mime = "0.3"
 nonzero_ext = "0.3"
 nostr = { git = "https://github.com/rust-nostr/nostr", rev = "df49d36ec29a168035db8b27a466acba45339875" }
 nostr-sdk = { git = "https://github.com/rust-nostr/nostr", rev = "df49d36ec29a168035db8b27a466acba45339875" }
-parking_lot = "0.12"
+parking_lot = "0.13"
 reqwest = { version = "0.13", features = ["json", "socks"] }
-rustls = { version = "0.23", features = ["ring"] }
+rustls = { version = "0.23", features = ["aws_lc_rs"] }
 simplelog = "0.12"
 socket2 = { version = "0.6", features = ["all"] }
 tokio = "1"
-tokio-graceful-shutdown = "0.19"
-tokio-tungstenite = "0.29"
-tungstenite = "0.29"
+tokio-graceful-shutdown = "0.20"
+tokio-tungstenite = "0.30"
+tungstenite = "0.30"
