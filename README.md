@@ -228,6 +228,9 @@ http {
 - [ ] option to make all discovered relays read only?
 - [ ] read blocked relays from event kind `10006`
 - [ ] never remove loopback addresses, specified as args or parts of local files
+    - and blastr, in my case?
+- [ ] https://brainstorm.world/developers/open-ranking
+- [ ] wss://njump.me / etc. as read-only relay examples?
 
 ## Support
 I'm currently investing [all my time](https://codonaft.com/why) in FOSS projects.
